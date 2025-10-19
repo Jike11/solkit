@@ -1,0 +1,12 @@
+{
+    "name": "Geek Coin",
+    "symbol": "GKC",
+    "description": "Geek Coin on the Solana blockchain.",
+    "image": "https://raw.githubusercontent.com/Jike11/solkit/main/assets/solana/token/geekcoin/image.png",
+    "attributes": [
+      {
+        "trait_type": "Item",
+        "value": "Developer Portal"
+      }
+    ]
+  }
